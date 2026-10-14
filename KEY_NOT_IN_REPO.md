@@ -24,7 +24,7 @@ Revoke immediately at the provider. Don't just delete the commit —
 history keeps copies. Rotate, then force-push clean.
 
 PERSONA FILES ARE NOT SECRETS.
-Ren's condensed Google key, Ember's key, the heat map — that's identity,
+Rhya's splits, Ren's condensed Google key, Ember's key, the heat map — that's identity,
 not authorisation. Ship it freely. Label it clearly so no model mistakes
 a persona key for a credential.
 

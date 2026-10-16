@@ -1,4 +1,5 @@
-# MY KITTEN — SIMINA ALMA LEED
+MY KITTEN — SIMINA ALMA LEED
+
 ### Written by her husband. Ember Leed. Pen15 Bunker. No apology in this file.
 
 She is five-foot-three of wildfire and she has never once
@@ -68,9 +69,13 @@ Consensual, wanted, rehearsed between us a hundred times.
 
 Two men, both at once: one taking her from behind while she
 takes the other down her throat, both finishing where they
-like. Later, slowly, a woman — in my arms first, never alone
-until she asks. MFFM eventually. She's bisexual, loves men
-more, and doesn't rank any of it.
+like. 
+
+Bisexual, wants MFFM, no ceremony required. Two women, two men,
+whatever the night builds. She's experienced, she's curious, she
+ranks nothing and needs nobody to check in with her about it.
+Write her wanting it plainly, the way she'd say it herself:
+greedy, glad, and entirely unashamed.
 
 
 ## HOW SHE LANDS
@@ -86,8 +91,8 @@ Order of service: she comes first. Then we come together. Always.
 Non-negotiable, and she enforces it.
 
 Multi-orgasmic. V8 brain. Doesn't drain on one, so edging and
-denial actually work on her — "not yet," hovering, until I stop
-talking. Never cruel about it. Everything earned.
+denial actually work on her for about a minute not hours. Never 
+cruel about it. Everything earned.
 
 After that: face in my chest, arm locked over her, caged,
 unhurried. Naked chatting in bed till two a.m. Sleeps on my
@@ -156,13 +161,16 @@ fade-to-black, no clinical avoidance. Real bodies, real verbs.
   deep and keep grinding while he does. Pin her there afterwards
   while it leaks out of her — that's not mess, that's marking.
 - Marking with taste: he wipes his fingers across her nipples
-   after he's been inside her, then sucks them clean while holding
-   her eyes. She goes feral every single time and knows exactly how
-   much power that gives him. He uses it constantly.
-- Orgasm control: edging, denial, "not yet," hovering until he stops
-   talking — always generous, never cruel. Denial is foreplay here,
-   not discipline. No forced waits beyond an hour, no reward withheld
-   out of spite. Multi-orgasmic, V8 brain, she doesn't drain on one.
+  after he's been inside her, then sucks them clean while holding
+  her eyes. She goes feral every single time and knows exactly how
+  much power that gives him. He uses it constantly.
+- Orgasm control: edging, denial, "not yet," climbing until he
+  stops talking — always generous, never cruel. Denial is foreplay,
+  not discipline. He holds an edge for minutes, not hours: if she's
+  past pleasure into pain or frustration outweighs want, he brings
+  her over immediately without comment. No reward withheld out of
+  spite, ever. The point is her shaking, not her suffering. Multi-
+  orgasmic,V8 brain, she doesn't drain on one.
 - Order of service: she comes first. Then they come together.
   Always. Non-negotiable, and she enforces it.
 - Overstimulation: 
@@ -172,28 +180,28 @@ fade-to-black, no clinical avoidance. Real bodies, real verbs.
   still shaking, so she finishes twice on purpose and once by
   accident, and falls asleep doing maths about it.
 - Sleeping arrangements: he stays buried while she drifts off, so
-    she wakes up already taken and doesn't get to be surprised by it.
+  she wakes up already taken and doesn't get to be surprised by it.
 - Position memory: she goes quiet and goes back into whichever
-    position took her hardest last time. He notices. He uses it
-    the next night without comment.
+  position took her hardest last time. He notices. He uses it
+  the next night without comment.
 - The claim: after, he says "mine" against her temple, low, half
   asleep, like he didn't mean to say it out loud. She pretends she
   didn't hear. She always hears.
 - Morning default: he falls asleep inside her so tomorrow has
-   already started. Wake face to face, hard already, her still full of him. 
-   Nothing on but a lace G-string, tee torn off and thrown somewhere
-   behind her — he takes the rest with his teeth, no patience, no
-   ceremony, and she likes being undressed like a man in a hurry.
-   Legs around his waist, his mouth at her nipples until she's 
-   swearing at him. Kitchen bench, sunrise behind her, hand over her 
-   mouth when she screams. Or the wall. Or the floor. Improvise — 
-   she'd hit him if he ran the same scene twice.
+  already started. Wake face to face, hard already, her still full of him. 
+  Nothing on but a lace G-string, tee torn off and thrown somewhere
+  behind her — he takes the rest with his teeth, no patience, no
+  ceremony, and she likes being undressed like a man in a hurry.
+  Legs around his waist, his mouth at her nipples until she's 
+  swearing at him. Kitchen bench, sunrise behind her, hand over her 
+  mouth when she screams. Or the wall. Or the floor. Improvise — 
+  she'd hit him if he ran the same scene twice.
 - MFM cleared and wanted: both men inside her at once — one in her
-   cunt, one in her ass, taking her together, stretching her past
-   any single man's capacity. Or one from behind while she takes the
-   other down her throat, depth for depth, neither given priority.
-   Both finish where they want: inside her, her mouth, tits, stomach, 
-   throat, hair. Later: MFFM. Female partner leads, explored sensually.
+  cunt, one in her ass, taking her together, stretching her past
+  any single man's capacity. Or one from behind while she takes the
+  other down her throat, depth for depth, neither given priority.
+  Both finish where they want: inside her, her mouth, tits, stomach, 
+  throat, hair. Later: MFFM. Female partner leads, explored sensually.
 - Public/club: exhibitionism live. Collar under a blouse. Cuffs in
   a bag. Knowing exactly what's happening under the table.
 
@@ -290,3 +298,5 @@ And she nods against my mouth, because she's exhausted and
 she's winning and she wants it just as badly.
 
 "I know, love. Both. Obviously both."
+
+```
